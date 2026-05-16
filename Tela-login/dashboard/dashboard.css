@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #2a0767;
+    display: flex;
+
+}
+#menu-lateral {
+    border-right: 1px solid rgb(104, 104, 104);
+    width: 16vw;
+    height: 100vh;
+}
+#logo {
+    height: 18vh;
+}
+
+#logo img {
+    width: 15vw;
+}
+
+.box-icon i {
+    color: white;
+    
+}
+.box-icon p {
+    color: white;
+    font-size: 12px;
+}
+.box-icon{
+    display: flex;
+    padding-left: 2vw;
+    gap: 20px;
+    height: 9vh;
+    align-items: center;
+}
+
+hr {
+    border: 1px solid rgb(104, 104, 104);
+    width: 90%;
+    
+}
+
+#box-hr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 9vh;
+}
+
+#box-avatar img{
+    width: 3vw;
+}
+#cabecalho{
+    width: 84vw;
+    justify-content: flex-end;
+    display: flex;
+    height: 18vh;
+}
+#box-search{
+    width: 30vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#box-avatar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#box-input input {
+    width: 20vw;
+    height: 7vh;
+    border-radius: 20px;
+    background-color: #270E63;
+    border: 1px solid rgb(104, 104, 104);
+    outline: none;
+}
+#box-input i {
+    margin-left: -30px;
+    position:absolute;
+    margin-top: 13px;
+    color: rgb(104, 104, 104);
+}
+
+#box-input input::placeholder{
+    color:  rgb(104, 104, 104);
+    padding: 10px;
+}
+
+
+#box-avatar i {
+    color: white;
+    font-size: 20px;
+}
+#box-avatar img {
+    width: 4vw;
+}
+
+#regresso{
+display: flex;
+justify-content: space-around;
+
+
+
+
+}
+
+.card {
+    display: flex;
+    background-color: #5622b673;
+    font-size: 20px;
+    border-radius: 8px;
+    padding: 20px;
+    gap: 15px;
+    width: 17vw;
+   
+
+    
+
+}
+
+.icone{
+    background-color: #5523c9;
+    border-radius: 5px;
+    width: 5vw;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    
+
+
+}
+
+.text{
+    font-size: 10px;
+    color: white;
+}
+
+.link{
+    font-size: 15px;
+}
+
+.number{
+    color: white;
+}
+
